@@ -1,4 +1,4 @@
-# Área sobre Recursos Externos a Moodle (LTI)
+# Área: Recursos Externos a Moodle/VLEs (LTI)
 Este área de desarrollo estudiará la posibilidad de compartir recursos externos a Moodle mediante el estándar LTI y APIs como xAPI.
 
 ## Enlaces
