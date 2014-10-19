@@ -8,6 +8,7 @@ Este área de desarrollo estudiará la posibilidad de compartir recursos externo
     * Noticias y progreso del proyecto: http://www.celtic-project.org/Project_blog
     * Documento (wiki) de "Best practices": http://celtic.lti.tools/wiki/LTI/Best_Practice
  * Introducción desde IMS Global: http://www.imsglobal.org/toolsinteroperability2.cfm
+ * Emulador de Consumidor LTI: http://ltiapps.net/test/tc-launch.php
 * Por investigar:
  * Workshop con ejemplo en PHP: http://www.celtic-project.org/Project_blog/2012/06/Dev8eD
  * Capas de encapsulación de LTI:
