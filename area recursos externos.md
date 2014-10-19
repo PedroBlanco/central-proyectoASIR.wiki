@@ -3,7 +3,8 @@ Este área de desarrollo estudiará la posibilidad de compartir recursos externo
 
 ## Enlaces
 * Conexión entre Moodle y otros sistemas mediante ITL:
- * http://www.imsglobal.org/toolsinteroperability2.cfm
- * http://www.imsglobal.org/images/celticposter.pdf
+ * Proyecto principal sobre LTI: http://www.celtic-project.org/
+  * Esquema resumen: http://www.imsglobal.org/images/celticposter.pdf
+ * Introducción desde IMS Global: http://www.imsglobal.org/toolsinteroperability2.cfm
 * Por investigar:
- * http://www.celtic-project.org/Project_blog/2012/06/Dev8eD
+ * Workshop con ejemplo en PHP: http://www.celtic-project.org/Project_blog/2012/06/Dev8eD
