@@ -8,5 +8,12 @@ Este área de desarrollo estudiará la posibilidad de compartir recursos externo
  * Introducción desde IMS Global: http://www.imsglobal.org/toolsinteroperability2.cfm
 * Por investigar:
  * Workshop con ejemplo en PHP: http://www.celtic-project.org/Project_blog/2012/06/Dev8eD
- * Clase PHP que encapsula la capa LTI (requerimientos básicos): http://projects.oscelot.org/gf/project/php-basic-lti/
-   * Comprobar el resto de http://projects.oscelot.org y http://ltiapps.net
+ * Capas de encapsulación de LTI:
+   * PHP - Requerimientos LTI básicos: http://projects.oscelot.org/gf/project/php-basic-lti/
+    * PHP - Requerimientos LTI completos (soportados por BlackBoard): http://projects.oscelot.org/gf/project/ltitoolproducer/
+    * Java: http://projects.oscelot.org/gf/project/java_lti_t_prov/
+ * Comprobar el resto de proyectos en:
+    * http://projects.oscelot.org
+    * http://ltiapps.net
+    * http://www.spvsoftwareproducts.com/
+
