@@ -19,4 +19,8 @@ Este área de desarrollo estudiará la posibilidad de compartir recursos externo
     * http://projects.oscelot.org
     * http://ltiapps.net
     * http://www.spvsoftwareproducts.com/
+ * Ejemplos de LTI:
+    * http://lti-examples.herokuapp.com/index.html
+ * LTI para aprender sobre LTI (!?):
+    * https://learn-lti.herokuapp.com/
 
