@@ -15,5 +15,8 @@ Las siguientes propuestas de implementación comparten algunos aspectos (p.e. us
 ### Propuesta 1: Extensión de Google Chrome
 La aplicación podría ser una extensión de Google Chrome con almacenamiento sincronizado con Google Sync.
 
+#### Recursos
+http://www.phase2technology.com/blog/so-you-want-to-build-a-chrome-extension/
+
 ### Propuesta 2: Aplicación en Node.js
 La aplicación podría implementarse mediante un Node.js, teniendo soporte multiusuario y posibilidad de compartir bancos de preguntas.
