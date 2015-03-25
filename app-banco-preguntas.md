@@ -7,5 +7,6 @@ Aplicación que nos permita gestionar los bancos de preguntas de Moodle mediante
  * Validar/Corregir
    * p.e. comprobar porcentajes
 * Gestión de grupos de preguntas
+ * Mover/copiar preguntas entre grupos diferentes
 
 La aplicación podría ser una extensión de Google Chrome con almacenamiento sincronizado con Google Sync.
