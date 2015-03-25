@@ -11,4 +11,5 @@ Este proyecto en GitHub sirve como nodo central de coordinación de mi proyecto 
 * [[Enlaces varios|enlaces-varios]]
 
 ## Ideas a investigar/desarrollar/relacionar
+* [[Aplicación para gestionar los bancos de preguntas de Moodle|app-banco-preguntas]].
 * [TODO]
