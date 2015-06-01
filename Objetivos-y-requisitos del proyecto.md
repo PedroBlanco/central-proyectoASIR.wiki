@@ -1,18 +1,19 @@
 #2. Objetivos y requisitos del proyecto
 
-##2.1. Encuestas
-
-El objetivo de este sub-proyecto es desarrollar un sistema de encuestas a un grupo de alumnos con las siguientes características:
+El objetivo de este proyecto es desarrollar un sistema generador de de encuestas anónimas a un grupo de alumnos con las siguientes características:
 
 * El sistema debe automatizar y facilitar:
   * La generación de encuestas.
   * La introducción de los datos.
   * La generación de los informes.
 * Debe mantenerse el anonimato.
-* El grupo de alumnos viene definido por la plataforma de tele-formación:
-  * Se debe controlar quién ha realizado la encuesta y quién falta por realizarla.
-* El sistema debe generar un informe con los datos agregados de la encuesta:
-  * Los campos de texto (sugerencias, quejas, opiniones, …), deben separarse para no ir junto al resto de datos de la encuesta.
+* El grupo de alumnos vendrá definido por la plataforma de teleformación:
+  * Es labor de la plataforma controlar quién ha realizado la encuesta y quién falta por realizarla.
+* El sistema debe facilitar la generación de informes con los datos agregados de la encuesta:
+  * Los informes generados asegurarán el anonimato de las respuestas.
+* Las encuestas generadas vendrán empaquetadas en formato SCORM 1.2, cumpliendo todas las normas del estándar que sean posibles.
+  * El estándar SCORM establece que los paquetes deben contener todos los recursos que necesiten para su ejecución, pero en nuestro caso haremos una excepción con la transmisión de los datos a receptor que grabará las respuestas en una base de datos.
+  * Al utilizar el estándar SCORM, las encuestas generadas pueden usarse en cualquier plataforma de teleformación que soporte dicho estándar y que no restrinja las peticiones al exterior de los paquetes, si bien se utilizará [Moodle] como plataforma de referencia.
 
 Debido a que el sistema existente sólo cumple los requisitos básicos de forma exigua, debemos plantear las siguientes modificaciones que mejoran considerablemente la utilidad, la usabilidad y la seguridad:
 
@@ -29,33 +30,16 @@ Debido a que el sistema existente sólo cumple los requisitos básicos de forma 
 * Usabilidad:
   * Administrador:
     * Generación automática del paquete contenedor de la encuesta con un interfaz:
-      * Elección de las preguntas.
-      * Configuración de la BD.
-      * Parámetros del archivo PHP, …
+      * Elección y personalización de las preguntas.
+      * Configuración del Receptor y de la base de datos.
+      * Reutilización de configuraciones y conjunto de preguntas.
   * Usuario:
     * Análisis sobre los elementos de UI a utilizar:
-      * Ajustar el tamaño de la letra para que no ocupe tanto espacio (diseño responsive, ajustado a las dimensiones de cada pantalla).
-      * Aclarar el uso de la barra de desplazamiento para puntuar, mediante el uso de ayuda contextual (tooltips automáticos mostrados al inicio).
+      * Diseño *responsive*, ajustado a las dimensiones y capacidades de los diversos dispositivos utilizables.
+      * Uso de ayuda contextual para ayudar y orientar en la ejecución de la encuesta.
 * Seguridad:
-  * Control mejorado de acceso en el archivo PHP:
+  * **TODO** Control mejorado de acceso en el archivo PHP:
+    * Referers
     * ¿OAuth para controlar la autenticidad de los mensajes generados por el SCORM y recibidos por el PHP?
 
-##2.2. Cuestionarios y tests
-
-El campo de aplicación de este sub-proyecto es específicamente la plataforma de tele-formación Moodle, por lo que entre los objetivos principales podemos encontrar la necesidad de conexión con esta plataforma. En cuanto a las funcionalidades que se piden están:
-
-* Interfaz generador de cuestionarios y tests.
-* Debe permitir la importación y exportación de preguntas y respuestas.
-  * El formato GIFT permite la definición sencilla de cuestionarios y tests con diferentes tipos de preguntas.
-
-##2.3. Documentación a entregar
-
-* Documentación a entregar (¿*deliverables*?)
-  * Código documentado - ¿estándares?
-  * Procedimiento de instalación.
-  * Manual de usuario.
-  * Presentación del proyecto.
-* Requisitos específicos de los módulos
-  * Encuestas
-  * Cuestionarios
-    * ¿Va a utilizarse en producción?
+[Moodle]: https://moodle.org/
