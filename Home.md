@@ -7,9 +7,6 @@
 
 1. [[Introducción]]
 2. [[Objetivos y requisitos del proyecto]]
-   1. Encuestas
-   2. Cuestionarios y tests
-   3. Documentación a entregar
 3. [[Estudio previo]]
    1. Estado actual
    2. Estudio de soluciones existentes
