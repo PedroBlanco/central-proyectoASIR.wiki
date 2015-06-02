@@ -2,6 +2,10 @@
 
 > **TODO**: *Todos los libros, páginas web y documentos en general empleados para el desarrollo.*
 
+# Formato SCORM
+
+
+
 ##Enlaces útiles:
 
 * Desarrollo de Moodle:
@@ -23,11 +27,4 @@
 * Definición y documentos de SCORM:
   * http://www.adlnet.gov/scorm/
   * http://www.adlnet.gov/scorm-users-guides-for-instructional-designers-and-programmers-are-now-available/
-* Generación de encuestas:
-  * http://www.tcexam.org/
-    * http://www.tcexam.org/features.php#export
-  * ¿Formato .gift?
-* Por investigar:
-  * http://www.vsscorm.net/run-time-environment-rte/run-time-environment-downloads/
-  * http://www.celtic-project.org/Project_blog/2012/06/Dev8eD
 

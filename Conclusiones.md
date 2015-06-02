@@ -13,3 +13,7 @@
 ##8.3. Futuras mejoras
 
 > **TODO**: *Posibilidades de ampliación o mejora del proyecto.*
+
+* Exportación de los datos en formatos específicos para su análisis estadístico.
+* Ampliación del tipo de preguntas utilizadas.
+* 

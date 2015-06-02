@@ -5,12 +5,12 @@ El objetivo de este proyecto es desarrollar un sistema generador de de encuestas
 * El sistema debe automatizar y facilitar:
   * La generación de encuestas.
   * La introducción de los datos.
-  * La generación de los informes.
+  * La exportación de los datos.
 * Debe mantenerse el anonimato.
 * El grupo de alumnos vendrá definido por la plataforma de teleformación:
   * Es labor de la plataforma controlar quién ha realizado la encuesta y quién falta por realizarla.
-* El sistema debe facilitar la generación de informes con los datos agregados de la encuesta:
-  * Los informes generados asegurarán el anonimato de las respuestas.
+* El sistema debe facilitar la exportación de los datos obtenidos en la encuesta:
+  * Los datos exportados deberían poder asegurar el anonimato de las respuestas individuales.
 * Las encuestas generadas vendrán empaquetadas en formato SCORM 1.2, cumpliendo todas las normas del estándar que sean posibles.
   * El estándar SCORM establece que los paquetes deben contener todos los recursos que necesiten para su ejecución, pero en nuestro caso haremos una excepción con la transmisión de los datos a receptor que grabará las respuestas en una base de datos.
   * Al utilizar el estándar SCORM, las encuestas generadas pueden usarse en cualquier plataforma de teleformación que soporte dicho estándar y que no restrinja las peticiones al exterior de los paquetes, si bien se utilizará [Moodle] como plataforma de referencia.
