@@ -1,61 +1,33 @@
 #5. Diseño
+
 ##5.1. Diseño general
 
-Podemos identificar los siguientes elementos comunes a los dos sub-proyectos que vamos a ejecutar:
+El proyecto base del cual partimos tiene la siguiente estructura:
 
-* Posibilidad de exportación hacia archivos con formato SCORM.
-  * La implementación de referencia del reproductor SCORM será la incluida en la versión de la plataforma Moodle.
-  * Pueden compartir la implementación de conexión al API de SCORM:
-    * **TODO**: Elegir la versión de la API SCORM a utilizar (la 2004r4 no está completamente soportada por Moodle y requiere un plugin propietario)
-* Generan uno o más documentos HTML:
-  * Pueden compartir la configuración de CSS para ofrecer una imagen consistente:
-    * Mediante la definición de un tema CSS propio.
-    * Mediante el uso del tema existente en la plataforma de tele-formación (Moodle como referencia).
+* Formulario HTML para introducir los parámetros de la encuesta.
+* Script PHP que recibe los parámetros y genera los siguientes archivos:
+  * Paquete SCORM con un conjunto y estructura fijos de preguntas.
+  * Archivos SQL con la definición de la base de datos y del usuario necesario para el acceso.
+  * Script PHP receptor de los datos de la encuesta.
 
+La apariencia del formulario PHP es muy simple, sin apenas control de errores. Tampoco tiene flexibilidad alguna en cuanto a la definición de la encuesta, pues las preguntas y la forma de estructurarlas no puede editarse.
 
-###5.1.1. Encuestas
+A continuación vamos a definir las líneas generales de mejora y desarrollo de nuevas funcionalidades:
 
-Al margen de los elementos comunes que hemos enumerado en el epígrafe superior, vamos a definir las líneas generales de este sub-proyecto incluyendo los siguientes componentes:
-
-* Actividad SCORM de encuesta:
-  * Hay que configurar de una forma determinada esta actividad SCORM en Moodle:
-    * Mediante la definición de una actividad para cada grupo objetivo de las encuestas se puede obtener la granularidad apropiada.
-    * En especial, hay que forzar que un alumno sólo pueda realizar una única vez la actividad y el paquete SCORM debe mandar la señal a Moodle de que el alumno ha acabado la actividad en cuanto se haya hecho el envío de los datos de la encuesta. Así nos aseguramos de que un alumno no pueda enviar dos veces la misma encuesta.
-  * En el estado actual, esto se controla internamente mediante el paquete SCORM, por lo que no ofrece seguridad total.
-  * El paquete SCORM consiste principalmente en un archivo xhtml que contiene el formulario y que utiliza Jquery-UI para los widgets a utilizar.
-  * Los paquetes SCORM deben ser autocontenidos (sin usar componentes externos al paquete), por lo que la versión de Jquery y los gráficos asociados van encapsulados.
-* BD en MySQL con una tabla para cada encuesta.
-* Archivo PHP en servidor que recibe los datos de la actividad SCORM mediante un POST y tras procesarlos los graba en la BD.
-  * El archivo PHP no comprueba el origen de los datos.
-  * Hay un archivo PHP diferente para cada encuesta.
-* Configuración del servidor web Apache que deshabilita los logs para el directorio del archivo PHP y para la actividad SCORM.
-
-
-###5.1.2. Cuestionarios y tests
-
-* Interfaz:
-  * Web basado en PHP:
-    * Almacenamiento en BD.
-    * ¿Almacenamiento en localStorage?
-  * ¿Web basado en NodeJS?
-* Tal vez se pueda extender TCExam para soportar las características que queremos:
-  * ¿Se podría conectar con Moodle a través de un LTI/VLE (o como sea)?
-  * Conexión con los usuarios de Moodle a través de CAS, LDAP o RADIUS.
-  * Exportación en TCExam del cuestionario/test en formato SCORM:
-    * Resuelve bastantes problemas, pero hay que estudiar el modo de calificar las preguntas cortas.
-* Formatos de importación:
-  * CSV / XLS
-  * ¿FreeMind/FreePlane?
-    * ¿Tiene FreePlane soporte de plugins?
-  * ¿Formato .gift?
-* Formatos de exportación:
-  * CSV / XLS
-  * ¿SCORM?
-  * ¿Importación directa a Moodle?
-  * PDF (pasar examen a papel y generar una plantilla de respuestas).
-  * ¿Formato .gift?
-  * ...
-
+* Interfaz del generador:
+  * Aplicación de principos de diseño *responsive*.
+  * Capacidad de personalización de la estructura y las preguntas que componen la encuesta mediante el interfaz.
+  * Mejora estética del interfaz mediante un diseño moderno y atractivo.
+  * Ayuda contextual y mensajes de retroalimentación útiles.
+  * Posibilidad de reutilización de configuraciones y encuestas por el mismo usuari, permitiendo la exportación e importación de las mismas.
+* Modelo de datos:
+  * Definición de un modelo de datos portable, al margen de que exista una plataforma de referencia.
+  * Diseño documentado y compatible para facilitar la interconexión con otros sistemas.
+* Documentación:
+  * Diseño y elaboración de un manual de usuario basado en historias de usuario.
+  * Análisis detallado de requerimientos y del proceso de instalación.
+  * Listado exhaustivo de características implementadas junto con posibles peculiaridades a tener en cuenta.
+  * Recomendaciones de configuración del paquete SCORM en Moodle como plataforma de referencia.
 
 ##5.2. Diseño detallado
 

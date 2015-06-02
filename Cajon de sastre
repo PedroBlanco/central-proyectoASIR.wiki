@@ -1,0 +1,15 @@
+# Cajón de sastre
+
+## Desde Diseño
+* Actividad SCORM de encuesta:
+  * Hay que configurar de una forma determinada esta actividad SCORM en Moodle:
+    * Mediante la definición de una actividad para cada grupo objetivo de las encuestas se puede obtener la granularidad apropiada.
+    * En especial, hay que forzar que un alumno sólo pueda realizar una única vez la actividad y el paquete SCORM debe mandar la señal a Moodle de que el alumno ha acabado la actividad en cuanto se haya hecho el envío de los datos de la encuesta. Así nos aseguramos de que un alumno no pueda enviar dos veces la misma encuesta.
+  * En el estado actual, esto se controla internamente mediante el paquete SCORM, por lo que no ofrece seguridad total.
+  * El paquete SCORM consiste principalmente en un archivo xhtml que contiene el formulario y que utiliza Jquery-UI para los widgets a utilizar.
+  * Los paquetes SCORM deben ser autocontenidos (sin usar componentes externos al paquete), por lo que la versión de Jquery y los gráficos asociados van encapsulados.
+* BD en MySQL con una tabla para cada encuesta.
+* Archivo PHP en servidor que recibe los datos de la actividad SCORM mediante un POST y tras procesarlos los graba en la BD.
+  * El archivo PHP no comprueba el origen de los datos.
+  * Hay un archivo PHP diferente para cada encuesta.
+* Configuración del servidor web Apache que deshabilita los logs para el directorio del archivo PHP y para la actividad SCORM.
