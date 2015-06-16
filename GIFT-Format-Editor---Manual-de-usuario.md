@@ -1,0 +1,1 @@
+GIFT Format Editor - Manual de usuario
