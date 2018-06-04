@@ -1,7 +1,7 @@
-#Proyecto Integrado: Generador de Encuestas SCORM
-##Blanco Wasmer, Pedro – 2º ASIR  Curso 2014/2015
+# Proyecto Integrado: Generador de Encuestas SCORM
+## Blanco Wasmer, Pedro – 2º ASIR  Curso 2014/2015
 
-##Índice
+## Índice
 
 1. [[Introducción]]
 2. [[Objetivos y requisitos del proyecto]]
